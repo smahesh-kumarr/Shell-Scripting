@@ -1,0 +1,24 @@
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           505M  1.6M  503M   1% /run
+/dev/sda3        44G   23G   20G  54% /
+tmpfs           2.5G     0  2.5G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           505M  120K  505M   1% /run/user/1000
+/dev/sr0         52M   52M     0 100% /media/masteradmin/VBox_GAs_7.0.14
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           505M  1.6M  503M   1% /run
+/dev/sda3        44G   23G   20G  54% /
+tmpfs           2.5G     0  2.5G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           505M  120K  505M   1% /run/user/1000
+/dev/sr0         52M   52M     0 100% /media/masteradmin/VBox_GAs_7.0.14
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           505M  1.6M  503M   1% /run
+/dev/sda3        44G   23G   20G  54% /
+tmpfs           2.5G     0  2.5G   0% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+/dev/sda2       512M  6.1M  506M   2% /boot/efi
+tmpfs           505M  120K  505M   1% /run/user/1000
+/dev/sr0         52M   52M     0 100% /media/masteradmin/VBox_GAs_7.0.14
